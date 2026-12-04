@@ -54,8 +54,7 @@ version banner — a missing or non-functional tool fails the check.
   package + `download:` `plan:` steps, the `check:` assertions) and the embedded
   `devops-tools-skill:` skill entity.
 - `package.json` — the Node.js dependency manifest the `nodejs` base consumes.
-- `CHANGELOG/` — per-CalVer release notes.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
